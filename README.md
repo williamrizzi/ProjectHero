@@ -3,12 +3,12 @@
 Este jogo foi desenvolvido como parte da disciplina de Programação 2, com o objetivo de criar uma experiência multiplayer para Windows utilizando a Unreal Engine 5. Nele, os jogadores controlam um trio de aventureiros que trabalham em equipe para enfrentar inimigos em um jogo de sobrevivência cooperativo de 5 ondas.
 
 Comandos de jogo:
-W A S D - Controle do personagem
-Q - Skill 1
-E - Skill 2
-R - Ultimate
-Mouse1 - Auto-Attack
-Mouse - Mira do personagem
+- W A S D - Controle do personagem
+- Q - Skill 1
+- E - Skill 2
+- R - Ultimate
+- Mouse1 - Auto-Attack
+- Mouse - Mira do personagem
 
 ---
 
