@@ -1,6 +1,14 @@
 # Project Hero
 
-Este jogo foi desenvolvido como parte da disciplina de Programação 2, com o objetivo de criar uma experiência multiplayer para Windows utilizando a Unreal Engine 5. Nele, os jogadores controlam um trio de aventureiros que trabalham em equipe para enfrentar inimigos, ajudar os moradores locais, descobrir segredos e explorar um mundo de fantasia em uma aventura cooperativa com elementos clássicos de RPG.
+Este jogo foi desenvolvido como parte da disciplina de Programação 2, com o objetivo de criar uma experiência multiplayer para Windows utilizando a Unreal Engine 5. Nele, os jogadores controlam um trio de aventureiros que trabalham em equipe para enfrentar inimigos em um jogo de sobrevivência cooperativo de 5 ondas.
+
+Comandos de jogo:
+W A S D - Controle do personagem
+Q - Skill 1
+E - Skill 2
+R - Ultimate
+Mouse1 - Auto-Attack
+Mouse - Mira do personagem
 
 ---
 
@@ -10,7 +18,11 @@ Este jogo foi desenvolvido como parte da disciplina de Programação 2, com o ob
 |-----------------------------------|---------------------------------------------------------------|
 | `BP_Knight BP_Ranger BP_Witch`    | Gerencia os comandos de movimentação e Ataques dos jogadores. |
 | `AB_Knight AB_Ranger AB_Witch`    | Controla as animações e eventos dos jogadores.                |
+| `BP_Enemy_Base`                   | Configura os estados básicos dos inimigo e barra de vida.     |
 | `BP_GameMode`                     | Gerencia a conexão entre os jogadores e seleção de personagem.|
+| `BP_GameMode_CharacterSelect`     | Gerencia a tela de seleção de personagem.			    |
+| `BP_GameMode_Map1`                | Gerencia o fluxo de inimigos e condições de vitória e derrota.|
+| `BP_PlayerState`                  | Gerencia o fluxo de dados de cada player em sua sessão local. |
 
 ---
 
@@ -27,19 +39,18 @@ Este jogo foi desenvolvido como parte da disciplina de Programação 2, com o ob
 
 - [x] Sistema de movimentação do personagem  
 - [x] Sistema de Animação
-- [ ] Conjuração de Ataques / Particulas
-- [ ] Level Design
-- [ ] IA inimigos 
-- [ ] Game Controller
-- [ ] Transição de leveis
-- [ ] Sincronização total
-- [ ] Interface / Tela de seleção de personagem
+- [x] Conjuração de Ataques / Particulas
+- [x] Level Design
+- [x] IA inimigos (Minion, Sorcerer, Boss)
+- [x] Game Controller
+- [x] Transição de levels
+- [x] Interface / Tela de seleção de personagem
 
 ---
 
 ## Link para a Build
 
-TBD
+https://drive.google.com/file/d/1FAK8XjkincqX24BlbSWBtwyS8RR16Foa/view?usp=sharing
 
 ---
 
@@ -54,6 +65,7 @@ TBD
  Caso o projeto utilize assets com licença ou baseados em tutoriais, cite as fontes aqui.
 
  - Free use Models by Kay Lousberg — [https://kaylousberg.itch.io/]
+ - William Rizzi (autor) - Game Design e Programação
 
 ---
 
@@ -72,7 +84,11 @@ O multiplayer atual atende à proposta básica de comunicação entre um Host e 
 
 ## Data de inicio do Projeto
 
-9 de outubro de 2026.
+9 de Outubro de 2026.
+
+## Entrega e Finalização desta Versão do Projeto
+
+27 de Novembro de 2026.
 
 
  
