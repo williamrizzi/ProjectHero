@@ -50,13 +50,13 @@ Comandos de jogo:
 
 ## Link para a Build
 
-https://drive.google.com/file/d/1FAK8XjkincqX24BlbSWBtwyS8RR16Foa/view?usp=sharing
+[https://williamrizzi.itch.io/grave]
 
 ---
 
 ## Vídeo de Apresentação
 
-TBD
+[https://youtu.be/Hge-LjFCVOI]
 
 ---
 
